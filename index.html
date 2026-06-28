@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home — IDEI</title>
+  <link rel="stylesheet" href="css/common.css">
+</head>
+<body>
+  <header class="top-bar" role="banner">
+    <div class="top-bar__logo">
+      <img src="materials/HKUBS_2025_IDEI.png" alt="HKU Business School IDEI">
+    </div>
+    <nav class="top-bar__nav" aria-label="Main navigation">
+      <a class="top-bar__btn" href="index.html">Home</a>
+      <a class="top-bar__btn" href="teaching-courses.html">Teaching Courses</a>
+      <a class="top-bar__btn" href="research-publication.html">Research Publication</a>
+      <button type="button" class="top-bar__btn" id="ai-tool-btn">AI Paper Analyzer</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="profile-section content-section">
+      <div class="profile">
+        <div class="profile__photo">
+          <img src="materials/news_7a.jpg" alt="Prof. Yulin Fang">
+        </div>
+        <div class="profile__info">
+          <h1>Prof. Yulin Fang</h1>
+          <dl class="profile__details">
+            <div class="profile__item">
+              <dt>Position</dt>
+              <dd>
+                Professor, Dep of Innovation and Information Mnagement<br>
+                Director, Institute of Digital Economy and Innovation
+              </dd>
+            </div>
+            <div class="profile__item">
+              <dt>Email</dt>
+              <dd><a href="mailto:ylfang@hku.hk">ylfang@hku.hk</a></dd>
+            </div>
+            <div class="profile__item">
+              <dt>Office</dt>
+              <dd>KKL 1315</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+
+      <div class="profile__bio">
+        <h2>Biography</h2>
+        <p>I am Professor of IS and Director of the Institute of Digital Economy and Innovation at HKU Business School, The University of Hong Kong. Previously, I served as Acting Head at CityU. I received my bachelor's and PhD education entirely in the IS field, with formal training in Asia, Europe, and then North America, reflecting both a strong IS core identity and a truly global academic background.</p>
+        <p>My research and editorial activities reflect a deep commitment to supporting the plurality and inclusiveness of the IS field. I have published over 80 research articles in IS and beyond, including MISQ, ISR, JMIS, JAIS, ISJ, EJIS, DSS, I&amp;M, IT&amp;P, POMS, JOM, SMJ, among others. My research has received over 12,000 citations (Google Scholar), with an H-index of 46. These works span diverse genres, theories, levels, and methods, including surveys, experiments, econometrics, qualitative studies and simulation.</p>
+      </div>
+    </section>
+
+    <section class="idei-section content-section">
+      <h2>Institute of Digital Economy and Innovation (IDEI)</h2>
+      <p>Sponsored by HKU Business School, the Institute of Digital Economy and Innovation (IDEI) focuses on interdisciplinary research of digital innovation and businesses in the digital era.</p>
+      <p>The mission of the IDEI is to make a positive impact based on rigorous research. While our research is academic in its process, our goal is to address, inform, and solve real-world challenges based on scientific analyses.</p>
+      <a class="btn-primary" href="https://idei.hkubs.hku.hk/" target="_blank" rel="noopener noreferrer">Visit IDEI Website</a>
+    </section>
+  </main>
+
+  <div class="modal-overlay" id="ai-modal" role="dialog" aria-modal="true" aria-labelledby="ai-modal-title">
+    <div class="modal">
+      <button type="button" class="modal__close" id="ai-modal-close" aria-label="Close">&times;</button>
+      <div class="modal__header">
+        <h2 class="modal__title" id="ai-modal-title">AI Paper Analyzer</h2>
+      </div>
+      <div class="modal__body">
+        <p>The AI tool for analyzing theoretical contributions of research papers is still under development.</p>
+        <p>Click OK to leave your contact information and register.</p>
+      </div>
+      <div class="modal__footer">
+        <button type="button" class="modal__ok" id="ai-modal-ok">OK</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/common.js"></script>
+</body>
+</html>
