@@ -30,7 +30,8 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0 calc(2rem * var(--bar-scale));
+  padding-left: max(1.5rem, calc((100vw - 960px) / 2 + 1.5rem));
+  padding-right: max(1.5rem, calc((100vw - 960px) / 2 + 1.5rem));
   background: #fff;
   box-shadow: var(--shadow);
 }
@@ -99,13 +100,8 @@ main {
   margin-bottom: 1.25rem;
 }
 
-.course-section > h1,
-.publications-section > h1 {
+.course-section > h1 {
   margin-bottom: 1rem;
-}
-
-.publications-section > h1 {
-  margin-bottom: 1.5rem;
 }
 
 .content-section p,
@@ -266,35 +262,6 @@ main {
   color: var(--hku-blue);
 }
 
-.publications-list {
-  margin: 0;
-  padding-left: 1.5rem;
-  list-style: decimal;
-}
-
-.publications-list li {
-  margin-bottom: 1rem;
-  color: #444;
-  line-height: 1.7;
-  padding-left: 0.35rem;
-}
-
-.publications-list li:last-child {
-  margin-bottom: 0;
-}
-
-.publications-list em {
-  font-style: italic;
-  color: var(--hku-blue);
-}
-
-.publications-list__award {
-  display: block;
-  margin-top: 0.35rem;
-  font-style: italic;
-  color: #666;
-}
-
 .modal-overlay {
   display: none;
   position: fixed;
@@ -379,19 +346,23 @@ main {
 
 .modal__footer {
   display: flex;
-  justify-content: flex-end;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 0.75rem;
   padding: 1rem 1.75rem 1.5rem;
   border-top: 1px solid #e8e8e8;
   background: #fafafa;
 }
 
-.modal__ok {
+.modal__btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 110px;
-  padding: 0.65rem 1.75rem;
-  font-size: 0.95rem;
+  flex: 1 1 0;
+  min-width: 0;
+  padding: 0.65rem 1rem;
+  font-size: 0.88rem;
   font-weight: 600;
   color: #fff;
   background: var(--hku-blue);
@@ -402,7 +373,7 @@ main {
   transition: background 0.2s;
 }
 
-.modal__ok:hover {
+.modal__btn:hover {
   background: var(--hku-blue-light);
 }
 

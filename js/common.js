@@ -1,8 +1,11 @@
 (function () {
   var aiBtn = document.getElementById("ai-tool-btn");
   var modal = document.getElementById("ai-modal");
-  var okBtn = document.getElementById("ai-modal-ok");
+  var googleBtn = document.getElementById("ai-modal-google");
+  var wjxBtn = document.getElementById("ai-modal-wjx");
   var closeBtn = document.getElementById("ai-modal-close");
+  var GOOGLE_FORM_URL = "https://forms.gle/t3ZNZahYRWruHvs7A";
+  var WENJUANXING_FORM_URL = "https://v.wjx.cn/vm/Q1EA0LU.aspx";
   var topBar = document.querySelector(".top-bar");
   var BAR_BASE_WIDTH = 960;
   var BAR_MAX_SCALE = 1.5;
@@ -37,7 +40,7 @@
   updateHeaderLayout();
   window.addEventListener("resize", updateHeaderLayout);
 
-  if (!aiBtn || !modal || !okBtn) {
+  if (!aiBtn || !modal) {
     return;
   }
 
@@ -49,9 +52,19 @@
     modal.classList.add("is-open");
   });
 
-  okBtn.addEventListener("click", function () {
-    window.location.href = "https://forms.gle/t3ZNZahYRWruHvs7A";
-  });
+  if (googleBtn) {
+    googleBtn.addEventListener("click", function () {
+      window.location.href = GOOGLE_FORM_URL;
+    });
+  }
+
+  if (wjxBtn) {
+    wjxBtn.addEventListener("click", function () {
+      if (WENJUANXING_FORM_URL) {
+        window.location.href = WENJUANXING_FORM_URL;
+      }
+    });
+  }
 
   if (closeBtn) {
     closeBtn.addEventListener("click", closeModal);
